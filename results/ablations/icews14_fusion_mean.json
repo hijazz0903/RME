@@ -1,0 +1,62 @@
+{
+  "config": {
+    "dataset": "ICEWS14",
+    "history_len": 3,
+    "decay": 0.9,
+    "rho": 0.05,
+    "max_paths": 8,
+    "max_path_len": 4,
+    "num_walks": 16,
+    "max_neg": 5,
+    "fusion": "mean",
+    "ht_agg": "len-weight",
+    "dim": 256,
+    "batch_size": 5000,
+    "lr": 0.005,
+    "weight_decay": 0.0,
+    "dropout": 0.1,
+    "neg_weight": 1.0,
+    "grad_clip": 1.0,
+    "epochs": 35,
+    "patience": 8,
+    "eval_every": 1,
+    "seed": 42,
+    "num_workers": 10,
+    "cache_dir": "cache",
+    "recompute_paths": false,
+    "unique_shared": false,
+    "tie_decoder": false,
+    "query_dir": "forward",
+    "cpu": false,
+    "save_json": "results/ablations/icews14_fusion_mean.json",
+    "save_ckpt": ""
+  },
+  "best_epoch": 14,
+  "valid": {
+    "mrr": 0.4646363854408264,
+    "hits1": 0.31277894973754883,
+    "hits3": 0.535236120223999,
+    "hits10": 0.7778952717781067,
+    "fwd_mrr": 0.4646363854408264,
+    "fwd_hits1": 0.31277894973754883,
+    "fwd_hits3": 0.535236120223999,
+    "fwd_hits10": 0.7778952717781067
+  },
+  "test": {
+    "mrr": 0.4550063908100128,
+    "hits1": 0.30999866127967834,
+    "hits3": 0.5151268839836121,
+    "hits10": 0.7617691159248352,
+    "fwd_mrr": 0.4550063908100128,
+    "fwd_hits1": 0.30999866127967834,
+    "fwd_hits3": 0.5151268839836121,
+    "fwd_hits10": 0.7617691159248352
+  },
+  "timing": {
+    "extract_sec": 9.64638376235962,
+    "train_sec": 38.613372802734375,
+    "eval_sec": 0.12604880332946777,
+    "total_with_extract_sec": 48.38580536842346,
+    "wall_sec": 39.97987484931946
+  }
+}

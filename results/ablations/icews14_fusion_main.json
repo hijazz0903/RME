@@ -1,0 +1,62 @@
+{
+  "config": {
+    "dataset": "ICEWS14",
+    "history_len": 3,
+    "decay": 0.9,
+    "rho": 0.05,
+    "max_paths": 8,
+    "max_path_len": 4,
+    "num_walks": 16,
+    "max_neg": 5,
+    "fusion": "main",
+    "ht_agg": "len-weight",
+    "dim": 256,
+    "batch_size": 5000,
+    "lr": 0.005,
+    "weight_decay": 0.0,
+    "dropout": 0.1,
+    "neg_weight": 1.0,
+    "grad_clip": 1.0,
+    "epochs": 35,
+    "patience": 8,
+    "eval_every": 1,
+    "seed": 42,
+    "num_workers": 10,
+    "cache_dir": "cache",
+    "recompute_paths": false,
+    "unique_shared": false,
+    "tie_decoder": false,
+    "query_dir": "forward",
+    "cpu": false,
+    "save_json": "results/ablations/icews14_fusion_main.json",
+    "save_ckpt": ""
+  },
+  "best_epoch": 19,
+  "valid": {
+    "mrr": 0.4268582761287689,
+    "hits1": 0.2834155559539795,
+    "hits3": 0.4809725284576416,
+    "hits10": 0.7374911904335022,
+    "fwd_mrr": 0.4268582761287689,
+    "fwd_hits1": 0.2834155559539795,
+    "fwd_hits3": 0.4809725284576416,
+    "fwd_hits10": 0.7374911904335022
+  },
+  "test": {
+    "mrr": 0.4095973074436188,
+    "hits1": 0.2686202824115753,
+    "hits3": 0.4654728174209595,
+    "hits10": 0.7207977175712585,
+    "fwd_mrr": 0.4095973074436188,
+    "fwd_hits1": 0.2686202824115753,
+    "fwd_hits3": 0.4654728174209595,
+    "fwd_hits10": 0.7207977175712585
+  },
+  "timing": {
+    "extract_sec": 9.64638376235962,
+    "train_sec": 38.87889075279236,
+    "eval_sec": 0.11115455627441406,
+    "total_with_extract_sec": 48.63642907142639,
+    "wall_sec": 40.156837701797485
+  }
+}

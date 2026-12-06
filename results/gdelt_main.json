@@ -1,0 +1,62 @@
+{
+  "config": {
+    "dataset": "GDELT",
+    "history_len": 3,
+    "decay": 0.9,
+    "rho": 0.05,
+    "max_paths": 8,
+    "max_path_len": 4,
+    "num_walks": 10,
+    "max_neg": 5,
+    "fusion": "gate",
+    "ht_agg": "len-weight",
+    "dim": 256,
+    "batch_size": 5000,
+    "lr": 0.005,
+    "weight_decay": 0.0,
+    "dropout": 0.1,
+    "neg_weight": 1.0,
+    "grad_clip": 1.0,
+    "epochs": 20,
+    "patience": 5,
+    "eval_every": 1,
+    "seed": 42,
+    "num_workers": 12,
+    "cache_dir": "cache",
+    "recompute_paths": false,
+    "unique_shared": false,
+    "tie_decoder": false,
+    "query_dir": "forward",
+    "cpu": false,
+    "save_json": "results/gdelt_main.json",
+    "save_ckpt": "checkpoints/gdelt_main.pt"
+  },
+  "best_epoch": 5,
+  "valid": {
+    "mrr": 0.26150450110435486,
+    "hits1": 0.12129499763250351,
+    "hits3": 0.28020018339157104,
+    "hits10": 0.6030155420303345,
+    "fwd_mrr": 0.26150450110435486,
+    "fwd_hits1": 0.12129499763250351,
+    "fwd_hits3": 0.28020018339157104,
+    "fwd_hits10": 0.6030155420303345
+  },
+  "test": {
+    "mrr": 0.2590906322002411,
+    "hits1": 0.11974800378084183,
+    "hits3": 0.2776396572589874,
+    "hits10": 0.595837414264679,
+    "fwd_mrr": 0.2590906322002411,
+    "fwd_hits1": 0.11974800378084183,
+    "fwd_hits3": 0.2776396572589874,
+    "fwd_hits10": 0.595837414264679
+  },
+  "timing": {
+    "extract_sec": 21.692680597305298,
+    "train_sec": 473.26036310195923,
+    "eval_sec": 4.594842433929443,
+    "total_with_extract_sec": 499.54788613319397,
+    "wall_sec": 503.48013257980347
+  }
+}
